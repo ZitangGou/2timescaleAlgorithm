@@ -1,0 +1,12 @@
+# Keep inputs, outputs, solver files, local notes and caches out of source control.
+*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/requirements-offline.txt
+!/rail_dispatch/
+!/rail_dispatch/*.py
+!/tests/
+!/tests/test_*.py
+!/docs/
+!/docs/*.md
