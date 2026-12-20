@@ -1,6 +1,12 @@
 # Two-timescale BESS dispatch in DC railway networks
 
-This package runs the research solvers for day-ahead scheduling, rolling dispatch, nonlinear power-flow replay and the offline comparison. The input archive contains the railway trajectories, precomputed station loads and tariff from the study. The measured PV time series and their derivatives are confidential. By default the program generates a synthetic PV profile. The costs and timings in [the archival table](docs/reference_results.csv) describe the original runs. They are comparison values, not expected output for synthetic PV.
+This package runs the research solvers for day-ahead scheduling, rolling dispatch, nonlinear power-flow replay and the offline comparison. It includes the train trajectories, precomputed station loads and electricity tariff used in the study.
+
+> **PV data availability**
+>
+> The original PV measurements used in the paper and the forecasts derived from them are confidential and cannot be released publicly. **To run the experiments with measured PV generation, [supply your own PV time series](#pv-input) using `--pv`.** If you omit `--pv`, the program generates a synthetic PV profile.
+>
+> You can repeat the experimental procedure with these inputs. Reproducing the [numerical results reported in the paper](docs/reference_results.csv) exactly requires the original PV data.
 
 ## Quick links
 
@@ -28,6 +34,8 @@ The tests and input verification run without a solver license. Running a dispatc
 
 ## Full operating day
 
+The commands below use synthetic PV. To use your own data, add `--pv ../signals/actual.csv` to all three commands, including the commands that reuse a saved plan.
+
 ~~~sh
 python run.py M1 --full --primal --plan-only --out ../rail-runs/plan
 python run.py M1 --steps 180 --plan-from ../rail-runs/plan --out ../rail-runs/preview
@@ -40,9 +48,23 @@ The original concurrent LP solve can return different SOC schedules at the same 
 
 ## PV input
 
-Use `--pv /path/to/actual.csv` on every command in a comparison to provide your own data. The CSV has a single column named PV, in MW per substation, starting at 05:00 in chronological order. Supply 1,080 minute records, 64,800 second records or 64,801 second records including 23:00. A minute value is held for 60 seconds. If an endpoint is missing, the final reading is repeated. Signed meter readings are preserved. The study uses the same actual PV signal at every substation. No calendar date needs to be supplied.
+Save your PV measurements outside the repository, for example in `../signals/actual.csv`. Use a single column named `PV` with power in **MW per substation**. The program applies this profile to every substation. Start at 05:00, keep the readings in chronological order and omit timestamps and row numbers.
 
-For a Shape or Bias run with external PV, also provide `--forecast-source /path/to/alternate.csv` with the unscaled alternative series in the same format. The four Bias runs use the first alternative multiplied by 0.7, 0.8, 1.2 and 1.3. The AR(1) cases generate forecasts from the actual profile. Without user inputs, all alternative series are synthetic.
+| Data rows, excluding the header | Sampling interval | Last reading |
+|---|---|---|
+| 1,080 | 1 minute | 22:59 |
+| 64,800 | 1 second | 22:59:59 |
+| 64,801 | 1 second | 23:00:00 |
+
+The program holds each minute value for 60 seconds and repeats the final reading if the 23:00 endpoint is missing. It preserves signed meter readings.
+
+Use the full input file even for a short test. This command runs the first 60 seconds with your data.
+
+~~~sh
+python run.py M1 --steps 60 --pv ../signals/actual.csv --out ../rail-runs/pv-check
+~~~
+
+Keep the same `--pv` file across comparison runs. For `Shape` and `Bias` cases with measured PV, also supply an unscaled alternative profile in the same format using `--forecast-source ../signals/alternate.csv`. The four `Bias` cases scale the first alternative by 0.7, 0.8, 1.2 and 1.3, respectively. The AR(1) cases generate forecasts directly from the supplied actual profile.
 
 ## Study map and run records
 
@@ -52,10 +74,10 @@ python commands.py --out ../rail-runs/full-study
 python commands.py --out ../rail-runs/private-study --pv-directory ../signals
 ~~~
 
-The last two commands **print** the full set of commands for inspection. They do not launch the campaign. The optional signals directory contains actual.csv and Shape1.csv through Shape4.csv. The 67 case labels correspond to 63 run directories because four coupled runs also produce the decoupled comparisons.
+The last two commands **print** the full set of commands for inspection. They do not launch the campaign. For the full study with your own data, place `actual.csv` and four alternative profiles named `Shape1.csv` through `Shape4.csv` in `../signals/`. The 67 case labels correspond to 63 run directories because four coupled runs also produce the decoupled comparisons.
 
 Read [the experiment guide](docs/experiments.md) before comparing results. Each run saves settings.json, environment.json, the working source, resolved inputs, solver logs and CSV files. Main metrics are in metrics.json. Offline runs also write offline_metrics.json. Reusing an output directory is disabled. A run directory can contain PV data, generated plots, references and intermediate variables. Keep these files out of version control.
 
 ## Scope
 
-The archive supports rerunning the procedure with replacement PV data. Exact numerical replication of measured-PV results requires the corresponding authorized PV series. Solver versions, LP degeneracy, hardware and the real-time cutoff can change individual actions and fallback counts. The original train-power sign convention is retained. These are simulation models. Linear fallback is approximate and its feasibility is evaluated by nonlinear replay.
+Solver versions, LP degeneracy, hardware and the real-time cutoff can change individual actions and fallback counts. The original train-power sign convention is retained. These are simulation models. Linear fallback is approximate and its feasibility is evaluated by nonlinear replay.
