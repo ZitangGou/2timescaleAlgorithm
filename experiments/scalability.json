@@ -1,0 +1,162 @@
+{
+  "S22-15": {
+    "entry": "src/variants/scaling/log_mixed_scaling.py",
+    "group": "Network size",
+    "title": "22 substations, 15 s",
+    "stations": 22,
+    "kWh": 500,
+    "da_model": "Continuous",
+    "rt_model": "Continuous",
+    "w3": 1,
+    "dt_da": 60,
+    "horizon_s": 15,
+    "time_budget_s": 1,
+    "bound_label": "±20 pp by argument",
+    "steps": 64800,
+    "where": [
+      "Section 4.6",
+      "Table 6"
+    ],
+    "inputs": [
+      "actual-traction-csv",
+      "load-avg-csv",
+      "traction-csv"
+    ],
+    "options": {
+      "horizon-hours": "18",
+      "seed": "15",
+      "pv-noise-seed": "15",
+      "pv-noise-level": "0",
+      "tss-num": "22",
+      "online-horizon": "15",
+      "dayahead-sec": "60",
+      "cplx-weight-track": "1",
+      "cplx-weight-l1": "20",
+      "cplx-weight-brake": "300",
+      "battery-capacity-kwh": "500",
+      "rt-track-bound": "20",
+      "stop-after-cplx": true
+    },
+    "stage": "realtime_cplx"
+  },
+  "S22-8": {
+    "entry": "src/variants/scaling/log_mixed_scaling.py",
+    "group": "Network size",
+    "title": "22 substations, 8 s",
+    "stations": 22,
+    "kWh": 500,
+    "da_model": "Continuous",
+    "rt_model": "Continuous",
+    "w3": 1,
+    "dt_da": 60,
+    "horizon_s": 8,
+    "time_budget_s": 1,
+    "bound_label": "±20 pp by argument",
+    "steps": 64800,
+    "where": [
+      "Section 4.6",
+      "Table 6"
+    ],
+    "inputs": [
+      "actual-traction-csv",
+      "load-avg-csv",
+      "traction-csv"
+    ],
+    "options": {
+      "horizon-hours": "18",
+      "seed": "15",
+      "pv-noise-seed": "15",
+      "pv-noise-level": "0",
+      "tss-num": "22",
+      "online-horizon": "8",
+      "dayahead-sec": "60",
+      "cplx-weight-track": "1",
+      "cplx-weight-l1": "20",
+      "cplx-weight-brake": "300",
+      "battery-capacity-kwh": "500",
+      "rt-track-bound": "20",
+      "stop-after-cplx": true
+    },
+    "stage": "realtime_cplx"
+  },
+  "S33-15": {
+    "entry": "src/variants/scaling/log_mixed_scaling.py",
+    "group": "Network size",
+    "title": "33 substations, 15 s",
+    "stations": 33,
+    "kWh": 500,
+    "da_model": "Continuous",
+    "rt_model": "Continuous",
+    "w3": 1,
+    "dt_da": 60,
+    "horizon_s": 15,
+    "time_budget_s": 1,
+    "bound_label": "±20 pp by argument",
+    "steps": 64800,
+    "where": [
+      "Section 4.6",
+      "Table 6"
+    ],
+    "inputs": [
+      "actual-traction-csv",
+      "load-avg-csv",
+      "traction-csv"
+    ],
+    "options": {
+      "horizon-hours": "18",
+      "seed": "15",
+      "pv-noise-seed": "15",
+      "pv-noise-level": "0",
+      "tss-num": "33",
+      "online-horizon": "15",
+      "dayahead-sec": "60",
+      "cplx-weight-track": "1",
+      "cplx-weight-l1": "20",
+      "cplx-weight-brake": "300",
+      "battery-capacity-kwh": "500",
+      "rt-track-bound": "20",
+      "stop-after-cplx": true
+    },
+    "stage": "realtime_cplx"
+  },
+  "S33-8": {
+    "entry": "src/variants/scaling/log_mixed_scaling.py",
+    "group": "Network size",
+    "title": "33 substations, 8 s",
+    "stations": 33,
+    "kWh": 500,
+    "da_model": "Continuous",
+    "rt_model": "Continuous",
+    "w3": 1,
+    "dt_da": 60,
+    "horizon_s": 8,
+    "time_budget_s": 1,
+    "bound_label": "±20 pp by argument",
+    "steps": 64800,
+    "where": [
+      "Section 4.6",
+      "Table 6"
+    ],
+    "inputs": [
+      "actual-traction-csv",
+      "load-avg-csv",
+      "traction-csv"
+    ],
+    "options": {
+      "horizon-hours": "18",
+      "seed": "15",
+      "pv-noise-seed": "15",
+      "pv-noise-level": "0",
+      "tss-num": "33",
+      "online-horizon": "8",
+      "dayahead-sec": "60",
+      "cplx-weight-track": "1",
+      "cplx-weight-l1": "20",
+      "cplx-weight-brake": "300",
+      "battery-capacity-kwh": "500",
+      "rt-track-bound": "20",
+      "stop-after-cplx": true
+    },
+    "stage": "realtime_cplx"
+  }
+}

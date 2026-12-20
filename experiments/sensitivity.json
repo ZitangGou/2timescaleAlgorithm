@@ -1,0 +1,1188 @@
+{
+  "Shape1": {
+    "entry": "src/variants/pv/run_batch.py",
+    "group": "PV profile",
+    "title": "Shape 1",
+    "stations": 11,
+    "kWh": 500,
+    "da_model": "Continuous",
+    "rt_model": "Continuous",
+    "w3": 40,
+    "dt_da": 60,
+    "horizon_s": 15,
+    "time_budget_s": 1,
+    "bound_label": "Solver default",
+    "steps": 64800,
+    "where": [
+      "Section 4.5.1",
+      "Fig. 10"
+    ],
+    "inputs": [
+      "actual-traction-csv",
+      "dayahead-pv-csv",
+      "load-avg-csv",
+      "traction-csv"
+    ],
+    "options": {
+      "horizon-hours": "18",
+      "seed": "15",
+      "pv-noise-seed": "15",
+      "pv-noise-level": "0",
+      "dayahead-sec": "60",
+      "cplx-weight-track": "40",
+      "stop-after-cplx": true
+    },
+    "stage": "realtime_cplx"
+  },
+  "Shape2": {
+    "entry": "src/variants/pv/run_batch.py",
+    "group": "PV profile",
+    "title": "Shape 2",
+    "stations": 11,
+    "kWh": 500,
+    "da_model": "Continuous",
+    "rt_model": "Continuous",
+    "w3": 40,
+    "dt_da": 60,
+    "horizon_s": 15,
+    "time_budget_s": 1,
+    "bound_label": "Solver default",
+    "steps": 64800,
+    "where": [
+      "Section 4.5.1",
+      "Fig. 10"
+    ],
+    "inputs": [
+      "actual-traction-csv",
+      "dayahead-pv-csv",
+      "load-avg-csv",
+      "traction-csv"
+    ],
+    "options": {
+      "horizon-hours": "18",
+      "seed": "15",
+      "pv-noise-seed": "15",
+      "pv-noise-level": "0",
+      "dayahead-sec": "60",
+      "cplx-weight-track": "40",
+      "stop-after-cplx": true
+    },
+    "stage": "realtime_cplx"
+  },
+  "Shape3": {
+    "entry": "src/variants/pv/run_batch.py",
+    "group": "PV profile",
+    "title": "Shape 3",
+    "stations": 11,
+    "kWh": 500,
+    "da_model": "Continuous",
+    "rt_model": "Continuous",
+    "w3": 40,
+    "dt_da": 60,
+    "horizon_s": 15,
+    "time_budget_s": 1,
+    "bound_label": "Solver default",
+    "steps": 64800,
+    "where": [
+      "Section 4.5.1",
+      "Fig. 10"
+    ],
+    "inputs": [
+      "actual-traction-csv",
+      "dayahead-pv-csv",
+      "load-avg-csv",
+      "traction-csv"
+    ],
+    "options": {
+      "horizon-hours": "18",
+      "seed": "15",
+      "pv-noise-seed": "15",
+      "pv-noise-level": "0",
+      "dayahead-sec": "60",
+      "cplx-weight-track": "40",
+      "stop-after-cplx": true
+    },
+    "stage": "realtime_cplx"
+  },
+  "Shape4": {
+    "entry": "src/variants/pv/run_batch.py",
+    "group": "PV profile",
+    "title": "Shape 4",
+    "stations": 11,
+    "kWh": 500,
+    "da_model": "Continuous",
+    "rt_model": "Continuous",
+    "w3": 40,
+    "dt_da": 60,
+    "horizon_s": 15,
+    "time_budget_s": 1,
+    "bound_label": "Solver default",
+    "steps": 64800,
+    "where": [
+      "Section 4.5.1",
+      "Fig. 10"
+    ],
+    "inputs": [
+      "actual-traction-csv",
+      "dayahead-pv-csv",
+      "load-avg-csv",
+      "traction-csv"
+    ],
+    "options": {
+      "horizon-hours": "18",
+      "seed": "15",
+      "pv-noise-seed": "15",
+      "pv-noise-level": "0",
+      "dayahead-sec": "60",
+      "cplx-weight-track": "40",
+      "stop-after-cplx": true
+    },
+    "stage": "realtime_cplx"
+  },
+  "Bias1": {
+    "entry": "src/variants/pv/run_batch.py",
+    "group": "PV bias",
+    "title": "Bias 1",
+    "stations": 11,
+    "kWh": 500,
+    "da_model": "Continuous",
+    "rt_model": "Continuous",
+    "w3": 40,
+    "dt_da": 60,
+    "horizon_s": 15,
+    "time_budget_s": 1,
+    "bound_label": "Solver default",
+    "steps": 64800,
+    "where": [
+      "Section 4.5.1",
+      "Fig. 10"
+    ],
+    "inputs": [
+      "actual-traction-csv",
+      "dayahead-pv-csv",
+      "load-avg-csv",
+      "traction-csv"
+    ],
+    "options": {
+      "horizon-hours": "18",
+      "seed": "15",
+      "pv-noise-seed": "15",
+      "pv-noise-level": "0",
+      "dayahead-sec": "60",
+      "cplx-weight-track": "40",
+      "stop-after-cplx": true
+    },
+    "stage": "realtime_cplx"
+  },
+  "Bias2": {
+    "entry": "src/variants/pv/run_batch.py",
+    "group": "PV bias",
+    "title": "Bias 2",
+    "stations": 11,
+    "kWh": 500,
+    "da_model": "Continuous",
+    "rt_model": "Continuous",
+    "w3": 40,
+    "dt_da": 60,
+    "horizon_s": 15,
+    "time_budget_s": 1,
+    "bound_label": "Solver default",
+    "steps": 64800,
+    "where": [
+      "Section 4.5.1",
+      "Fig. 10"
+    ],
+    "inputs": [
+      "actual-traction-csv",
+      "dayahead-pv-csv",
+      "load-avg-csv",
+      "traction-csv"
+    ],
+    "options": {
+      "horizon-hours": "18",
+      "seed": "15",
+      "pv-noise-seed": "15",
+      "pv-noise-level": "0",
+      "dayahead-sec": "60",
+      "cplx-weight-track": "40",
+      "stop-after-cplx": true
+    },
+    "stage": "realtime_cplx"
+  },
+  "Bias3": {
+    "entry": "src/variants/pv/run_batch.py",
+    "group": "PV bias",
+    "title": "Bias 3",
+    "stations": 11,
+    "kWh": 500,
+    "da_model": "Continuous",
+    "rt_model": "Continuous",
+    "w3": 40,
+    "dt_da": 60,
+    "horizon_s": 15,
+    "time_budget_s": 1,
+    "bound_label": "Solver default",
+    "steps": 64800,
+    "where": [
+      "Section 4.5.1",
+      "Fig. 10"
+    ],
+    "inputs": [
+      "actual-traction-csv",
+      "dayahead-pv-csv",
+      "load-avg-csv",
+      "traction-csv"
+    ],
+    "options": {
+      "horizon-hours": "18",
+      "seed": "15",
+      "pv-noise-seed": "15",
+      "pv-noise-level": "0",
+      "dayahead-sec": "60",
+      "cplx-weight-track": "40",
+      "stop-after-cplx": true
+    },
+    "stage": "realtime_cplx"
+  },
+  "Bias4": {
+    "entry": "src/variants/pv/run_batch.py",
+    "group": "PV bias",
+    "title": "Bias 4",
+    "stations": 11,
+    "kWh": 500,
+    "da_model": "Continuous",
+    "rt_model": "Continuous",
+    "w3": 40,
+    "dt_da": 60,
+    "horizon_s": 15,
+    "time_budget_s": 1,
+    "bound_label": "Solver default",
+    "steps": 64800,
+    "where": [
+      "Section 4.5.1",
+      "Fig. 10"
+    ],
+    "inputs": [
+      "actual-traction-csv",
+      "dayahead-pv-csv",
+      "load-avg-csv",
+      "traction-csv"
+    ],
+    "options": {
+      "horizon-hours": "18",
+      "seed": "15",
+      "pv-noise-seed": "15",
+      "pv-noise-level": "0",
+      "dayahead-sec": "60",
+      "cplx-weight-track": "40",
+      "stop-after-cplx": true
+    },
+    "stage": "realtime_cplx"
+  },
+  "BASE": {
+    "entry": "src/online/log_mixed_ipopt.py",
+    "group": "Forecast baseline",
+    "title": "Day-ahead reference from the actual timetable and PV inputs",
+    "stations": 11,
+    "kWh": 500,
+    "da_model": "Continuous",
+    "rt_model": "Continuous",
+    "w3": 40,
+    "dt_da": 60,
+    "horizon_s": 15,
+    "time_budget_s": 1,
+    "bound_label": "Solver default",
+    "steps": 64800,
+    "where": [
+      "Section 4.5.1",
+      "Section 4.5.2",
+      "Fig. 10",
+      "Fig. 11"
+    ],
+    "inputs": [
+      "actual-traction-csv",
+      "load-avg-csv",
+      "traction-csv"
+    ],
+    "options": {
+      "horizon-hours": "18",
+      "seed": "15",
+      "pv-noise-seed": "15",
+      "pv-noise-level": "0",
+      "dayahead-sec": "60",
+      "cplx-weight-track": "40",
+      "stop-after-cplx": true
+    },
+    "stage": "realtime_cplx"
+  },
+  "PV101": {
+    "entry": "src/online/log_mixed_ipopt.py",
+    "group": "AR(1)",
+    "title": "PV seed 101",
+    "stations": 11,
+    "kWh": 500,
+    "da_model": "Continuous",
+    "rt_model": "Continuous",
+    "w3": 40,
+    "dt_da": 60,
+    "horizon_s": 15,
+    "time_budget_s": 1,
+    "bound_label": "Solver default",
+    "steps": 64800,
+    "where": [
+      "Section 4.5.1",
+      "Section 4.5.2",
+      "Fig. 10",
+      "Fig. 11"
+    ],
+    "inputs": [
+      "actual-traction-csv",
+      "dayahead-pv-csv",
+      "load-avg-csv",
+      "traction-csv"
+    ],
+    "options": {
+      "horizon-hours": "18",
+      "seed": "15",
+      "pv-noise-seed": "15",
+      "pv-noise-level": "0",
+      "dayahead-sec": "60",
+      "cplx-weight-track": "40",
+      "stop-after-cplx": true
+    },
+    "stage": "realtime_cplx"
+  },
+  "T5-25": {
+    "entry": "src/online/log_mixed_ipopt.py",
+    "group": "Headway ±5 s",
+    "title": "Timetable seed 25",
+    "stations": 11,
+    "kWh": 500,
+    "da_model": "Continuous",
+    "rt_model": "Continuous",
+    "w3": 40,
+    "dt_da": 60,
+    "horizon_s": 15,
+    "time_budget_s": 1,
+    "bound_label": "Solver default",
+    "steps": 64800,
+    "where": [
+      "Section 4.5.2",
+      "Fig. 11"
+    ],
+    "inputs": [
+      "actual-traction-csv",
+      "load-avg-csv",
+      "traction-csv"
+    ],
+    "options": {
+      "horizon-hours": "18",
+      "seed": "15",
+      "pv-noise-seed": "15",
+      "pv-noise-level": "0",
+      "dayahead-sec": "60",
+      "cplx-weight-track": "40",
+      "stop-after-cplx": true
+    },
+    "stage": "realtime_cplx"
+  },
+  "T15-25": {
+    "entry": "src/online/log_mixed_ipopt.py",
+    "group": "Headway ±15 s",
+    "title": "Timetable seed 25",
+    "stations": 11,
+    "kWh": 500,
+    "da_model": "Continuous",
+    "rt_model": "Continuous",
+    "w3": 40,
+    "dt_da": 60,
+    "horizon_s": 15,
+    "time_budget_s": 1,
+    "bound_label": "Solver default",
+    "steps": 64800,
+    "where": [
+      "Section 4.5.2",
+      "Fig. 11"
+    ],
+    "inputs": [
+      "actual-traction-csv",
+      "load-avg-csv",
+      "traction-csv"
+    ],
+    "options": {
+      "horizon-hours": "18",
+      "seed": "15",
+      "pv-noise-seed": "15",
+      "pv-noise-level": "0",
+      "dayahead-sec": "60",
+      "cplx-weight-track": "40",
+      "stop-after-cplx": true
+    },
+    "stage": "realtime_cplx"
+  },
+  "T30-25": {
+    "entry": "src/online/log_mixed_ipopt.py",
+    "group": "Headway ±30 s",
+    "title": "Timetable seed 25",
+    "stations": 11,
+    "kWh": 500,
+    "da_model": "Continuous",
+    "rt_model": "Continuous",
+    "w3": 40,
+    "dt_da": 60,
+    "horizon_s": 15,
+    "time_budget_s": 1,
+    "bound_label": "Solver default",
+    "steps": 64800,
+    "where": [
+      "Section 4.5.2",
+      "Fig. 11"
+    ],
+    "inputs": [
+      "actual-traction-csv",
+      "load-avg-csv",
+      "traction-csv"
+    ],
+    "options": {
+      "horizon-hours": "18",
+      "seed": "15",
+      "pv-noise-seed": "15",
+      "pv-noise-level": "0",
+      "dayahead-sec": "60",
+      "cplx-weight-track": "40",
+      "stop-after-cplx": true
+    },
+    "stage": "realtime_cplx"
+  },
+  "J25": {
+    "entry": "src/online/log_mixed_ipopt.py",
+    "group": "Joint errors",
+    "title": "Headway ±15 s, seed 25 and PV seed 101",
+    "stations": 11,
+    "kWh": 500,
+    "da_model": "Continuous",
+    "rt_model": "Continuous",
+    "w3": 40,
+    "dt_da": 60,
+    "horizon_s": 15,
+    "time_budget_s": 1,
+    "bound_label": "Solver default",
+    "steps": 64800,
+    "where": [
+      "Section 4.5.2",
+      "Fig. 11"
+    ],
+    "inputs": [
+      "actual-traction-csv",
+      "dayahead-pv-csv",
+      "load-avg-csv",
+      "traction-csv"
+    ],
+    "options": {
+      "horizon-hours": "18",
+      "seed": "15",
+      "pv-noise-seed": "15",
+      "pv-noise-level": "0",
+      "dayahead-sec": "60",
+      "cplx-weight-track": "40",
+      "stop-after-cplx": true
+    },
+    "stage": "realtime_cplx"
+  },
+  "PV102": {
+    "entry": "src/online/log_mixed_ipopt.py",
+    "group": "AR(1)",
+    "title": "PV seed 102",
+    "stations": 11,
+    "kWh": 500,
+    "da_model": "Continuous",
+    "rt_model": "Continuous",
+    "w3": 40,
+    "dt_da": 60,
+    "horizon_s": 15,
+    "time_budget_s": 1,
+    "bound_label": "Solver default",
+    "steps": 64800,
+    "where": [
+      "Section 4.5.1",
+      "Section 4.5.2",
+      "Fig. 10",
+      "Fig. 11"
+    ],
+    "inputs": [
+      "actual-traction-csv",
+      "dayahead-pv-csv",
+      "load-avg-csv",
+      "traction-csv"
+    ],
+    "options": {
+      "horizon-hours": "18",
+      "seed": "15",
+      "pv-noise-seed": "15",
+      "pv-noise-level": "0",
+      "dayahead-sec": "60",
+      "cplx-weight-track": "40",
+      "stop-after-cplx": true
+    },
+    "stage": "realtime_cplx"
+  },
+  "T5-35": {
+    "entry": "src/online/log_mixed_ipopt.py",
+    "group": "Headway ±5 s",
+    "title": "Timetable seed 35",
+    "stations": 11,
+    "kWh": 500,
+    "da_model": "Continuous",
+    "rt_model": "Continuous",
+    "w3": 40,
+    "dt_da": 60,
+    "horizon_s": 15,
+    "time_budget_s": 1,
+    "bound_label": "Solver default",
+    "steps": 64800,
+    "where": [
+      "Section 4.5.2",
+      "Fig. 11"
+    ],
+    "inputs": [
+      "actual-traction-csv",
+      "load-avg-csv",
+      "traction-csv"
+    ],
+    "options": {
+      "horizon-hours": "18",
+      "seed": "15",
+      "pv-noise-seed": "15",
+      "pv-noise-level": "0",
+      "dayahead-sec": "60",
+      "cplx-weight-track": "40",
+      "stop-after-cplx": true
+    },
+    "stage": "realtime_cplx"
+  },
+  "T15-35": {
+    "entry": "src/online/log_mixed_ipopt.py",
+    "group": "Headway ±15 s",
+    "title": "Timetable seed 35",
+    "stations": 11,
+    "kWh": 500,
+    "da_model": "Continuous",
+    "rt_model": "Continuous",
+    "w3": 40,
+    "dt_da": 60,
+    "horizon_s": 15,
+    "time_budget_s": 1,
+    "bound_label": "Solver default",
+    "steps": 64800,
+    "where": [
+      "Section 4.5.2",
+      "Fig. 11"
+    ],
+    "inputs": [
+      "actual-traction-csv",
+      "load-avg-csv",
+      "traction-csv"
+    ],
+    "options": {
+      "horizon-hours": "18",
+      "seed": "15",
+      "pv-noise-seed": "15",
+      "pv-noise-level": "0",
+      "dayahead-sec": "60",
+      "cplx-weight-track": "40",
+      "stop-after-cplx": true
+    },
+    "stage": "realtime_cplx"
+  },
+  "T30-35": {
+    "entry": "src/online/log_mixed_ipopt.py",
+    "group": "Headway ±30 s",
+    "title": "Timetable seed 35",
+    "stations": 11,
+    "kWh": 500,
+    "da_model": "Continuous",
+    "rt_model": "Continuous",
+    "w3": 40,
+    "dt_da": 60,
+    "horizon_s": 15,
+    "time_budget_s": 1,
+    "bound_label": "Solver default",
+    "steps": 64800,
+    "where": [
+      "Section 4.5.2",
+      "Fig. 11"
+    ],
+    "inputs": [
+      "actual-traction-csv",
+      "load-avg-csv",
+      "traction-csv"
+    ],
+    "options": {
+      "horizon-hours": "18",
+      "seed": "15",
+      "pv-noise-seed": "15",
+      "pv-noise-level": "0",
+      "dayahead-sec": "60",
+      "cplx-weight-track": "40",
+      "stop-after-cplx": true
+    },
+    "stage": "realtime_cplx"
+  },
+  "J35": {
+    "entry": "src/online/log_mixed_ipopt.py",
+    "group": "Joint errors",
+    "title": "Headway ±15 s, seed 35 and PV seed 102",
+    "stations": 11,
+    "kWh": 500,
+    "da_model": "Continuous",
+    "rt_model": "Continuous",
+    "w3": 40,
+    "dt_da": 60,
+    "horizon_s": 15,
+    "time_budget_s": 1,
+    "bound_label": "Solver default",
+    "steps": 64800,
+    "where": [
+      "Section 4.5.2",
+      "Fig. 11"
+    ],
+    "inputs": [
+      "actual-traction-csv",
+      "dayahead-pv-csv",
+      "load-avg-csv",
+      "traction-csv"
+    ],
+    "options": {
+      "horizon-hours": "18",
+      "seed": "15",
+      "pv-noise-seed": "15",
+      "pv-noise-level": "0",
+      "dayahead-sec": "60",
+      "cplx-weight-track": "40",
+      "stop-after-cplx": true
+    },
+    "stage": "realtime_cplx"
+  },
+  "PV103": {
+    "entry": "src/online/log_mixed_ipopt.py",
+    "group": "AR(1)",
+    "title": "PV seed 103",
+    "stations": 11,
+    "kWh": 500,
+    "da_model": "Continuous",
+    "rt_model": "Continuous",
+    "w3": 40,
+    "dt_da": 60,
+    "horizon_s": 15,
+    "time_budget_s": 1,
+    "bound_label": "Solver default",
+    "steps": 64800,
+    "where": [
+      "Section 4.5.1",
+      "Section 4.5.2",
+      "Fig. 10",
+      "Fig. 11"
+    ],
+    "inputs": [
+      "actual-traction-csv",
+      "dayahead-pv-csv",
+      "load-avg-csv",
+      "traction-csv"
+    ],
+    "options": {
+      "horizon-hours": "18",
+      "seed": "15",
+      "pv-noise-seed": "15",
+      "pv-noise-level": "0",
+      "dayahead-sec": "60",
+      "cplx-weight-track": "40",
+      "stop-after-cplx": true
+    },
+    "stage": "realtime_cplx"
+  },
+  "T5-45": {
+    "entry": "src/online/log_mixed_ipopt.py",
+    "group": "Headway ±5 s",
+    "title": "Timetable seed 45",
+    "stations": 11,
+    "kWh": 500,
+    "da_model": "Continuous",
+    "rt_model": "Continuous",
+    "w3": 40,
+    "dt_da": 60,
+    "horizon_s": 15,
+    "time_budget_s": 1,
+    "bound_label": "Solver default",
+    "steps": 64800,
+    "where": [
+      "Section 4.5.2",
+      "Fig. 11"
+    ],
+    "inputs": [
+      "actual-traction-csv",
+      "load-avg-csv",
+      "traction-csv"
+    ],
+    "options": {
+      "horizon-hours": "18",
+      "seed": "15",
+      "pv-noise-seed": "15",
+      "pv-noise-level": "0",
+      "dayahead-sec": "60",
+      "cplx-weight-track": "40",
+      "stop-after-cplx": true
+    },
+    "stage": "realtime_cplx"
+  },
+  "T15-45": {
+    "entry": "src/online/log_mixed_ipopt.py",
+    "group": "Headway ±15 s",
+    "title": "Timetable seed 45",
+    "stations": 11,
+    "kWh": 500,
+    "da_model": "Continuous",
+    "rt_model": "Continuous",
+    "w3": 40,
+    "dt_da": 60,
+    "horizon_s": 15,
+    "time_budget_s": 1,
+    "bound_label": "Solver default",
+    "steps": 64800,
+    "where": [
+      "Section 4.5.2",
+      "Fig. 11"
+    ],
+    "inputs": [
+      "actual-traction-csv",
+      "load-avg-csv",
+      "traction-csv"
+    ],
+    "options": {
+      "horizon-hours": "18",
+      "seed": "15",
+      "pv-noise-seed": "15",
+      "pv-noise-level": "0",
+      "dayahead-sec": "60",
+      "cplx-weight-track": "40",
+      "stop-after-cplx": true
+    },
+    "stage": "realtime_cplx"
+  },
+  "T30-45": {
+    "entry": "src/online/log_mixed_ipopt.py",
+    "group": "Headway ±30 s",
+    "title": "Timetable seed 45",
+    "stations": 11,
+    "kWh": 500,
+    "da_model": "Continuous",
+    "rt_model": "Continuous",
+    "w3": 40,
+    "dt_da": 60,
+    "horizon_s": 15,
+    "time_budget_s": 1,
+    "bound_label": "Solver default",
+    "steps": 64800,
+    "where": [
+      "Section 4.5.2",
+      "Fig. 11"
+    ],
+    "inputs": [
+      "actual-traction-csv",
+      "load-avg-csv",
+      "traction-csv"
+    ],
+    "options": {
+      "horizon-hours": "18",
+      "seed": "15",
+      "pv-noise-seed": "15",
+      "pv-noise-level": "0",
+      "dayahead-sec": "60",
+      "cplx-weight-track": "40",
+      "stop-after-cplx": true
+    },
+    "stage": "realtime_cplx"
+  },
+  "J45": {
+    "entry": "src/online/log_mixed_ipopt.py",
+    "group": "Joint errors",
+    "title": "Headway ±15 s, seed 45 and PV seed 103",
+    "stations": 11,
+    "kWh": 500,
+    "da_model": "Continuous",
+    "rt_model": "Continuous",
+    "w3": 40,
+    "dt_da": 60,
+    "horizon_s": 15,
+    "time_budget_s": 1,
+    "bound_label": "Solver default",
+    "steps": 64800,
+    "where": [
+      "Section 4.5.2",
+      "Fig. 11"
+    ],
+    "inputs": [
+      "actual-traction-csv",
+      "dayahead-pv-csv",
+      "load-avg-csv",
+      "traction-csv"
+    ],
+    "options": {
+      "horizon-hours": "18",
+      "seed": "15",
+      "pv-noise-seed": "15",
+      "pv-noise-level": "0",
+      "dayahead-sec": "60",
+      "cplx-weight-track": "40",
+      "stop-after-cplx": true
+    },
+    "stage": "realtime_cplx"
+  },
+  "PV104": {
+    "entry": "src/online/log_mixed_ipopt.py",
+    "group": "AR(1)",
+    "title": "PV seed 104",
+    "stations": 11,
+    "kWh": 500,
+    "da_model": "Continuous",
+    "rt_model": "Continuous",
+    "w3": 40,
+    "dt_da": 60,
+    "horizon_s": 15,
+    "time_budget_s": 1,
+    "bound_label": "Solver default",
+    "steps": 64800,
+    "where": [
+      "Section 4.5.1",
+      "Section 4.5.2",
+      "Fig. 10",
+      "Fig. 11"
+    ],
+    "inputs": [
+      "actual-traction-csv",
+      "dayahead-pv-csv",
+      "load-avg-csv",
+      "traction-csv"
+    ],
+    "options": {
+      "horizon-hours": "18",
+      "seed": "15",
+      "pv-noise-seed": "15",
+      "pv-noise-level": "0",
+      "dayahead-sec": "60",
+      "cplx-weight-track": "40",
+      "stop-after-cplx": true
+    },
+    "stage": "realtime_cplx"
+  },
+  "T5-55": {
+    "entry": "src/online/log_mixed_ipopt.py",
+    "group": "Headway ±5 s",
+    "title": "Timetable seed 55",
+    "stations": 11,
+    "kWh": 500,
+    "da_model": "Continuous",
+    "rt_model": "Continuous",
+    "w3": 40,
+    "dt_da": 60,
+    "horizon_s": 15,
+    "time_budget_s": 1,
+    "bound_label": "Solver default",
+    "steps": 64800,
+    "where": [
+      "Section 4.5.2",
+      "Fig. 11"
+    ],
+    "inputs": [
+      "actual-traction-csv",
+      "load-avg-csv",
+      "traction-csv"
+    ],
+    "options": {
+      "horizon-hours": "18",
+      "seed": "15",
+      "pv-noise-seed": "15",
+      "pv-noise-level": "0",
+      "dayahead-sec": "60",
+      "cplx-weight-track": "40",
+      "stop-after-cplx": true
+    },
+    "stage": "realtime_cplx"
+  },
+  "T15-55": {
+    "entry": "src/online/log_mixed_ipopt.py",
+    "group": "Headway ±15 s",
+    "title": "Timetable seed 55",
+    "stations": 11,
+    "kWh": 500,
+    "da_model": "Continuous",
+    "rt_model": "Continuous",
+    "w3": 40,
+    "dt_da": 60,
+    "horizon_s": 15,
+    "time_budget_s": 1,
+    "bound_label": "Solver default",
+    "steps": 64800,
+    "where": [
+      "Section 4.5.2",
+      "Fig. 11"
+    ],
+    "inputs": [
+      "actual-traction-csv",
+      "load-avg-csv",
+      "traction-csv"
+    ],
+    "options": {
+      "horizon-hours": "18",
+      "seed": "15",
+      "pv-noise-seed": "15",
+      "pv-noise-level": "0",
+      "dayahead-sec": "60",
+      "cplx-weight-track": "40",
+      "stop-after-cplx": true
+    },
+    "stage": "realtime_cplx"
+  },
+  "T30-55": {
+    "entry": "src/online/log_mixed_ipopt.py",
+    "group": "Headway ±30 s",
+    "title": "Timetable seed 55",
+    "stations": 11,
+    "kWh": 500,
+    "da_model": "Continuous",
+    "rt_model": "Continuous",
+    "w3": 40,
+    "dt_da": 60,
+    "horizon_s": 15,
+    "time_budget_s": 1,
+    "bound_label": "Solver default",
+    "steps": 64800,
+    "where": [
+      "Section 4.5.2",
+      "Fig. 11"
+    ],
+    "inputs": [
+      "actual-traction-csv",
+      "load-avg-csv",
+      "traction-csv"
+    ],
+    "options": {
+      "horizon-hours": "18",
+      "seed": "15",
+      "pv-noise-seed": "15",
+      "pv-noise-level": "0",
+      "dayahead-sec": "60",
+      "cplx-weight-track": "40",
+      "stop-after-cplx": true
+    },
+    "stage": "realtime_cplx"
+  },
+  "J55": {
+    "entry": "src/online/log_mixed_ipopt.py",
+    "group": "Joint errors",
+    "title": "Headway ±15 s, seed 55 and PV seed 104",
+    "stations": 11,
+    "kWh": 500,
+    "da_model": "Continuous",
+    "rt_model": "Continuous",
+    "w3": 40,
+    "dt_da": 60,
+    "horizon_s": 15,
+    "time_budget_s": 1,
+    "bound_label": "Solver default",
+    "steps": 64800,
+    "where": [
+      "Section 4.5.2",
+      "Fig. 11"
+    ],
+    "inputs": [
+      "actual-traction-csv",
+      "dayahead-pv-csv",
+      "load-avg-csv",
+      "traction-csv"
+    ],
+    "options": {
+      "horizon-hours": "18",
+      "seed": "15",
+      "pv-noise-seed": "15",
+      "pv-noise-level": "0",
+      "dayahead-sec": "60",
+      "cplx-weight-track": "40",
+      "stop-after-cplx": true
+    },
+    "stage": "realtime_cplx"
+  },
+  "PV105": {
+    "entry": "src/online/log_mixed_ipopt.py",
+    "group": "AR(1)",
+    "title": "PV seed 105",
+    "stations": 11,
+    "kWh": 500,
+    "da_model": "Continuous",
+    "rt_model": "Continuous",
+    "w3": 40,
+    "dt_da": 60,
+    "horizon_s": 15,
+    "time_budget_s": 1,
+    "bound_label": "Solver default",
+    "steps": 64800,
+    "where": [
+      "Section 4.5.1",
+      "Section 4.5.2",
+      "Fig. 10",
+      "Fig. 11"
+    ],
+    "inputs": [
+      "actual-traction-csv",
+      "dayahead-pv-csv",
+      "load-avg-csv",
+      "traction-csv"
+    ],
+    "options": {
+      "horizon-hours": "18",
+      "seed": "15",
+      "pv-noise-seed": "15",
+      "pv-noise-level": "0",
+      "dayahead-sec": "60",
+      "cplx-weight-track": "40",
+      "stop-after-cplx": true
+    },
+    "stage": "realtime_cplx"
+  },
+  "T5-65": {
+    "entry": "src/online/log_mixed_ipopt.py",
+    "group": "Headway ±5 s",
+    "title": "Timetable seed 65",
+    "stations": 11,
+    "kWh": 500,
+    "da_model": "Continuous",
+    "rt_model": "Continuous",
+    "w3": 40,
+    "dt_da": 60,
+    "horizon_s": 15,
+    "time_budget_s": 1,
+    "bound_label": "Solver default",
+    "steps": 64800,
+    "where": [
+      "Section 4.5.2",
+      "Fig. 11"
+    ],
+    "inputs": [
+      "actual-traction-csv",
+      "load-avg-csv",
+      "traction-csv"
+    ],
+    "options": {
+      "horizon-hours": "18",
+      "seed": "15",
+      "pv-noise-seed": "15",
+      "pv-noise-level": "0",
+      "dayahead-sec": "60",
+      "cplx-weight-track": "40",
+      "stop-after-cplx": true
+    },
+    "stage": "realtime_cplx"
+  },
+  "T15-65": {
+    "entry": "src/online/log_mixed_ipopt.py",
+    "group": "Headway ±15 s",
+    "title": "Timetable seed 65",
+    "stations": 11,
+    "kWh": 500,
+    "da_model": "Continuous",
+    "rt_model": "Continuous",
+    "w3": 40,
+    "dt_da": 60,
+    "horizon_s": 15,
+    "time_budget_s": 1,
+    "bound_label": "Solver default",
+    "steps": 64800,
+    "where": [
+      "Section 4.5.2",
+      "Fig. 11"
+    ],
+    "inputs": [
+      "actual-traction-csv",
+      "load-avg-csv",
+      "traction-csv"
+    ],
+    "options": {
+      "horizon-hours": "18",
+      "seed": "15",
+      "pv-noise-seed": "15",
+      "pv-noise-level": "0",
+      "dayahead-sec": "60",
+      "cplx-weight-track": "40",
+      "stop-after-cplx": true
+    },
+    "stage": "realtime_cplx"
+  },
+  "T30-65": {
+    "entry": "src/online/log_mixed_ipopt.py",
+    "group": "Headway ±30 s",
+    "title": "Timetable seed 65",
+    "stations": 11,
+    "kWh": 500,
+    "da_model": "Continuous",
+    "rt_model": "Continuous",
+    "w3": 40,
+    "dt_da": 60,
+    "horizon_s": 15,
+    "time_budget_s": 1,
+    "bound_label": "Solver default",
+    "steps": 64800,
+    "where": [
+      "Section 4.5.2",
+      "Fig. 11"
+    ],
+    "inputs": [
+      "actual-traction-csv",
+      "load-avg-csv",
+      "traction-csv"
+    ],
+    "options": {
+      "horizon-hours": "18",
+      "seed": "15",
+      "pv-noise-seed": "15",
+      "pv-noise-level": "0",
+      "dayahead-sec": "60",
+      "cplx-weight-track": "40",
+      "stop-after-cplx": true
+    },
+    "stage": "realtime_cplx"
+  },
+  "J65": {
+    "entry": "src/online/log_mixed_ipopt.py",
+    "group": "Joint errors",
+    "title": "Headway ±15 s, seed 65 and PV seed 105",
+    "stations": 11,
+    "kWh": 500,
+    "da_model": "Continuous",
+    "rt_model": "Continuous",
+    "w3": 40,
+    "dt_da": 60,
+    "horizon_s": 15,
+    "time_budget_s": 1,
+    "bound_label": "Solver default",
+    "steps": 64800,
+    "where": [
+      "Section 4.5.2",
+      "Fig. 11"
+    ],
+    "inputs": [
+      "actual-traction-csv",
+      "dayahead-pv-csv",
+      "load-avg-csv",
+      "traction-csv"
+    ],
+    "options": {
+      "horizon-hours": "18",
+      "seed": "15",
+      "pv-noise-seed": "15",
+      "pv-noise-level": "0",
+      "dayahead-sec": "60",
+      "cplx-weight-track": "40",
+      "stop-after-cplx": true
+    },
+    "stage": "realtime_cplx"
+  }
+}

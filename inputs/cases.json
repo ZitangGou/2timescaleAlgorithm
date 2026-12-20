@@ -1,0 +1,307 @@
+{
+  "M0": {
+    "traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "actual-traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "load-avg-csv": "scenarios/n11_j0_s15_load.csv.xz"
+  },
+  "M1": {
+    "traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "actual-traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "load-avg-csv": "scenarios/n11_j0_s15_load.csv.xz"
+  },
+  "D1": {
+    "traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "actual-traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "load-avg-csv": "scenarios/n11_j0_s15_load.csv.xz"
+  },
+  "M5": {
+    "traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "actual-traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "load-avg-csv": "scenarios/n11_j0_s15_load.csv.xz"
+  },
+  "D5": {
+    "traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "actual-traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "load-avg-csv": "scenarios/n11_j0_s15_load.csv.xz"
+  },
+  "M10": {
+    "traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "actual-traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "load-avg-csv": "scenarios/n11_j0_s15_load.csv.xz"
+  },
+  "D10": {
+    "traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "actual-traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "load-avg-csv": "scenarios/n11_j0_s15_load.csv.xz"
+  },
+  "M40": {
+    "traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "actual-traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "load-avg-csv": "scenarios/n11_j0_s15_load.csv.xz"
+  },
+  "D40": {
+    "traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "actual-traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "load-avg-csv": "scenarios/n11_j0_s15_load.csv.xz"
+  },
+  "M100": {
+    "traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "actual-traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "load-avg-csv": "scenarios/n11_j0_s15_load.csv.xz"
+  },
+  "D100": {
+    "traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "actual-traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "load-avg-csv": "scenarios/n11_j0_s15_load.csv.xz"
+  },
+  "SOFT": {
+    "traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "actual-traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "load-avg-csv": "scenarios/n11_j0_s15_load.csv.xz"
+  },
+  "EXEC": {
+    "traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "actual-traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "load-avg-csv": "scenarios/n11_j0_s15_load.csv.xz"
+  },
+  "B0-500": {
+    "traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "actual-traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "load-avg-csv": "scenarios/n11_j0_s15_load.csv.xz"
+  },
+  "B0-1000": {
+    "traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "actual-traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "load-avg-csv": "scenarios/n11_j0_s15_load.csv.xz"
+  },
+  "B0-2000": {
+    "traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "actual-traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "load-avg-csv": "scenarios/n11_j0_s15_load.csv.xz"
+  },
+  "B1": {
+    "traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "actual-traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "load-avg-csv": "scenarios/n11_j0_s15_load.csv.xz"
+  },
+  "A0": {
+    "traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "actual-traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "load-avg-csv": "scenarios/n11_j0_s15_load.csv.xz"
+  },
+  "A1": {
+    "traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "actual-traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "load-avg-csv": "scenarios/n11_j0_s15_load.csv.xz"
+  },
+  "A1000": {
+    "traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "actual-traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "load-avg-csv": "scenarios/n11_j0_s15_load.csv.xz"
+  },
+  "A2000": {
+    "traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "actual-traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "load-avg-csv": "scenarios/n11_j0_s15_load.csv.xz"
+  },
+  "HOLD": {
+    "traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "actual-traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "load-avg-csv": "scenarios/n11_j0_s15_load.csv.xz"
+  },
+  "QUAD": {
+    "traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "actual-traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "load-avg-csv": "scenarios/n11_j0_s15_load.csv.xz"
+  },
+  "S22-15": {
+    "traction-csv": "scenarios/n22_j0_s15_traction.csv.xz",
+    "actual-traction-csv": "scenarios/n22_j0_s15_traction.csv.xz",
+    "load-avg-csv": "scenarios/n22_j0_s15_load.csv.xz"
+  },
+  "S22-8": {
+    "traction-csv": "scenarios/n22_j0_s15_traction.csv.xz",
+    "actual-traction-csv": "scenarios/n22_j0_s15_traction.csv.xz",
+    "load-avg-csv": "scenarios/n22_j0_s15_load.csv.xz"
+  },
+  "S33-15": {
+    "traction-csv": "scenarios/n33_j0_s15_traction.csv.xz",
+    "actual-traction-csv": "scenarios/n33_j0_s15_traction.csv.xz",
+    "load-avg-csv": "scenarios/n33_j0_s15_load.csv.xz"
+  },
+  "S33-8": {
+    "traction-csv": "scenarios/n33_j0_s15_traction.csv.xz",
+    "actual-traction-csv": "scenarios/n33_j0_s15_traction.csv.xz",
+    "load-avg-csv": "scenarios/n33_j0_s15_load.csv.xz"
+  },
+  "Shape1": {
+    "traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "actual-traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "load-avg-csv": "scenarios/n11_j0_s15_load.csv.xz"
+  },
+  "Shape2": {
+    "traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "actual-traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "load-avg-csv": "scenarios/n11_j0_s15_load.csv.xz"
+  },
+  "Shape3": {
+    "traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "actual-traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "load-avg-csv": "scenarios/n11_j0_s15_load.csv.xz"
+  },
+  "Shape4": {
+    "traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "actual-traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "load-avg-csv": "scenarios/n11_j0_s15_load.csv.xz"
+  },
+  "Bias1": {
+    "traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "actual-traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "load-avg-csv": "scenarios/n11_j0_s15_load.csv.xz"
+  },
+  "Bias2": {
+    "traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "actual-traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "load-avg-csv": "scenarios/n11_j0_s15_load.csv.xz"
+  },
+  "Bias3": {
+    "traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "actual-traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "load-avg-csv": "scenarios/n11_j0_s15_load.csv.xz"
+  },
+  "Bias4": {
+    "traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "actual-traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "load-avg-csv": "scenarios/n11_j0_s15_load.csv.xz"
+  },
+  "BASE": {
+    "traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "actual-traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "load-avg-csv": "scenarios/n11_j0_s15_load.csv.xz"
+  },
+  "PV101": {
+    "traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "actual-traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "load-avg-csv": "scenarios/n11_j0_s15_load.csv.xz"
+  },
+  "T5-25": {
+    "traction-csv": "scenarios/n11_j5_s25_traction.csv.xz",
+    "actual-traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "load-avg-csv": "scenarios/n11_j5_s25_load.csv.xz"
+  },
+  "T15-25": {
+    "traction-csv": "scenarios/n11_j15_s25_traction.csv.xz",
+    "actual-traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "load-avg-csv": "scenarios/n11_j15_s25_load.csv.xz"
+  },
+  "T30-25": {
+    "traction-csv": "scenarios/n11_j30_s25_traction.csv.xz",
+    "actual-traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "load-avg-csv": "scenarios/n11_j30_s25_load.csv.xz"
+  },
+  "J25": {
+    "traction-csv": "scenarios/n11_j15_s25_traction.csv.xz",
+    "actual-traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "load-avg-csv": "scenarios/n11_j15_s25_load.csv.xz"
+  },
+  "PV102": {
+    "traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "actual-traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "load-avg-csv": "scenarios/n11_j0_s15_load.csv.xz"
+  },
+  "T5-35": {
+    "traction-csv": "scenarios/n11_j5_s35_traction.csv.xz",
+    "actual-traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "load-avg-csv": "scenarios/n11_j5_s35_load.csv.xz"
+  },
+  "T15-35": {
+    "traction-csv": "scenarios/n11_j15_s35_traction.csv.xz",
+    "actual-traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "load-avg-csv": "scenarios/n11_j15_s35_load.csv.xz"
+  },
+  "T30-35": {
+    "traction-csv": "scenarios/n11_j30_s35_traction.csv.xz",
+    "actual-traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "load-avg-csv": "scenarios/n11_j30_s35_load.csv.xz"
+  },
+  "J35": {
+    "traction-csv": "scenarios/n11_j15_s35_traction.csv.xz",
+    "actual-traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "load-avg-csv": "scenarios/n11_j15_s35_load.csv.xz"
+  },
+  "PV103": {
+    "traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "actual-traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "load-avg-csv": "scenarios/n11_j0_s15_load.csv.xz"
+  },
+  "T5-45": {
+    "traction-csv": "scenarios/n11_j5_s45_traction.csv.xz",
+    "actual-traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "load-avg-csv": "scenarios/n11_j5_s45_load.csv.xz"
+  },
+  "T15-45": {
+    "traction-csv": "scenarios/n11_j15_s45_traction.csv.xz",
+    "actual-traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "load-avg-csv": "scenarios/n11_j15_s45_load.csv.xz"
+  },
+  "T30-45": {
+    "traction-csv": "scenarios/n11_j30_s45_traction.csv.xz",
+    "actual-traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "load-avg-csv": "scenarios/n11_j30_s45_load.csv.xz"
+  },
+  "J45": {
+    "traction-csv": "scenarios/n11_j15_s45_traction.csv.xz",
+    "actual-traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "load-avg-csv": "scenarios/n11_j15_s45_load.csv.xz"
+  },
+  "PV104": {
+    "traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "actual-traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "load-avg-csv": "scenarios/n11_j0_s15_load.csv.xz"
+  },
+  "T5-55": {
+    "traction-csv": "scenarios/n11_j5_s55_traction.csv.xz",
+    "actual-traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "load-avg-csv": "scenarios/n11_j5_s55_load.csv.xz"
+  },
+  "T15-55": {
+    "traction-csv": "scenarios/n11_j15_s55_traction.csv.xz",
+    "actual-traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "load-avg-csv": "scenarios/n11_j15_s55_load.csv.xz"
+  },
+  "T30-55": {
+    "traction-csv": "scenarios/n11_j30_s55_traction.csv.xz",
+    "actual-traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "load-avg-csv": "scenarios/n11_j30_s55_load.csv.xz"
+  },
+  "J55": {
+    "traction-csv": "scenarios/n11_j15_s55_traction.csv.xz",
+    "actual-traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "load-avg-csv": "scenarios/n11_j15_s55_load.csv.xz"
+  },
+  "PV105": {
+    "traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "actual-traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "load-avg-csv": "scenarios/n11_j0_s15_load.csv.xz"
+  },
+  "T5-65": {
+    "traction-csv": "scenarios/n11_j5_s65_traction.csv.xz",
+    "actual-traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "load-avg-csv": "scenarios/n11_j5_s65_load.csv.xz"
+  },
+  "T15-65": {
+    "traction-csv": "scenarios/n11_j15_s65_traction.csv.xz",
+    "actual-traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "load-avg-csv": "scenarios/n11_j15_s65_load.csv.xz"
+  },
+  "T30-65": {
+    "traction-csv": "scenarios/n11_j30_s65_traction.csv.xz",
+    "actual-traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "load-avg-csv": "scenarios/n11_j30_s65_load.csv.xz"
+  },
+  "J65": {
+    "traction-csv": "scenarios/n11_j15_s65_traction.csv.xz",
+    "actual-traction-csv": "scenarios/n11_j0_s15_traction.csv.xz",
+    "load-avg-csv": "scenarios/n11_j15_s65_load.csv.xz"
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "price.csv": {
+    "rows": 24,
+    "sha256": "98b678998472cd64c0eb7b2867acca309aecbc5ab266f530cd79b59175067da7",
+    "size_bytes": 358
+  },
+  "scenarios/n11_j0_s15_load.csv.xz": {
+    "rows": 64800,
+    "sha256": "b414e664e88786c33acc1e9486f89c98a2c032166f9148eb010bdf248ffb4f18",
+    "size_bytes": 13851858
+  },
+  "scenarios/n11_j0_s15_traction.csv.xz": {
+    "rows": 1935681,
+    "sha256": "3fc8495dcc22d4f77cb685108ca793d780f55d4b4983ec3cabf0e0ec507178a0",
+    "size_bytes": 169792924
+  },
+  "scenarios/n11_j15_s25_load.csv.xz": {
+    "rows": 64800,
+    "sha256": "cc622ae6ac8056901e756683039d59e76f483efb91ce1625e3921e446ff8a904",
+    "size_bytes": 13848968
+  },
+  "scenarios/n11_j15_s25_traction.csv.xz": {
+    "rows": 1938834,
+    "sha256": "4f8bb445ed9c97afb499b928029622b4a1e19c4e621bd6cf8809a5bba5169601",
+    "size_bytes": 170076269
+  },
+  "scenarios/n11_j15_s35_load.csv.xz": {
+    "rows": 64800,
+    "sha256": "b6782284e5c7a3cc89875dd6a3d28c6c3a8c16994af0961bb8fe276ea364b3c7",
+    "size_bytes": 13849446
+  },
+  "scenarios/n11_j15_s35_traction.csv.xz": {
+    "rows": 1938249,
+    "sha256": "09ae9190f431762c1cea01b5125e95e953f79982d9eea8e12ef0107beaa2859f",
+    "size_bytes": 170023954
+  },
+  "scenarios/n11_j15_s45_load.csv.xz": {
+    "rows": 64800,
+    "sha256": "e00e9379c9ab59ff7cc3e0b69d8dfca793b5fdc0e208479d1eeeaf77151d8a5a",
+    "size_bytes": 13852460
+  },
+  "scenarios/n11_j15_s45_traction.csv.xz": {
+    "rows": 1935512,
+    "sha256": "0e7efba4f6b585204fed5f7cf163b762f33ec8f66dca6c320ef304fd5d61567d",
+    "size_bytes": 169777639
+  },
+  "scenarios/n11_j15_s55_load.csv.xz": {
+    "rows": 64800,
+    "sha256": "78934733950f6e77bc623e4b8aa85ec17ed6985459f95775a6ecffe8a3476dbf",
+    "size_bytes": 13853976
+  },
+  "scenarios/n11_j15_s55_traction.csv.xz": {
+    "rows": 1933701,
+    "sha256": "76e6fc2bbf6a3aa708119ac112e7e14f97e9478e34562557749717486ad4915c",
+    "size_bytes": 169614460
+  },
+  "scenarios/n11_j15_s65_load.csv.xz": {
+    "rows": 64800,
+    "sha256": "6557efc2f4f4059f17d48beaa0e405614d1531f32b94aac8b3989353b9df4e66",
+    "size_bytes": 13850600
+  },
+  "scenarios/n11_j15_s65_traction.csv.xz": {
+    "rows": 1936937,
+    "sha256": "61cc4afad5d705151dc3fe1a40347fb70958ded98b250e74c3b222017fd276c6",
+    "size_bytes": 169905588
+  },
+  "scenarios/n11_j30_s25_load.csv.xz": {
+    "rows": 64800,
+    "sha256": "a0f0ac2b36abfa025473d205ec541de22783864eac100c4253ff21cd9ee855a1",
+    "size_bytes": 13844591
+  },
+  "scenarios/n11_j30_s25_traction.csv.xz": {
+    "rows": 1941829,
+    "sha256": "e096c94317e852b3013736a6fb0c10ae3d05db1c76d42c5d02c73588c5ce8026",
+    "size_bytes": 170345720
+  },
+  "scenarios/n11_j30_s35_load.csv.xz": {
+    "rows": 64800,
+    "sha256": "b350edb8aae5bd20821cdfa83990cd2a8f4131a06aa72fe3a089e0edc1d644b7",
+    "size_bytes": 13843199
+  },
+  "scenarios/n11_j30_s35_traction.csv.xz": {
+    "rows": 1940749,
+    "sha256": "348deb5b8fca5c9c18b3c8d61938c5e001dba2c4bd69e893477923522fe5a364",
+    "size_bytes": 170248370
+  },
+  "scenarios/n11_j30_s45_load.csv.xz": {
+    "rows": 64800,
+    "sha256": "c1aeaa3b0278d72bc146f35ce0f36f18b782e915e046ed34bc4ff5b028cb07f7",
+    "size_bytes": 13848402
+  },
+  "scenarios/n11_j30_s45_traction.csv.xz": {
+    "rows": 1935183,
+    "sha256": "4585a5c90ed6e6163c8486bd9a8c701db6e3a27f807ba88aea1ffc669356ef4a",
+    "size_bytes": 169748392
+  },
+  "scenarios/n11_j30_s55_load.csv.xz": {
+    "rows": 64800,
+    "sha256": "5acf0260053275795e1cd9aca58011a90b9f19fd4d1f8021681946ce3a79f11e",
+    "size_bytes": 13849883
+  },
+  "scenarios/n11_j30_s55_traction.csv.xz": {
+    "rows": 1931993,
+    "sha256": "7485acd36375cf5a9609437242b442453b30897a10b741e83d4431163495c005",
+    "size_bytes": 169461291
+  },
+  "scenarios/n11_j30_s65_load.csv.xz": {
+    "rows": 64800,
+    "sha256": "0fd5289a793f8ff170959eaf0c38e253d3225bf2cb919bb440a3946f498ed1ad",
+    "size_bytes": 13846040
+  },
+  "scenarios/n11_j30_s65_traction.csv.xz": {
+    "rows": 1938209,
+    "sha256": "7a886dcb6828e05e1aa93011d7492a6813759ad827a962db1cf264d90eb20514",
+    "size_bytes": 170020473
+  },
+  "scenarios/n11_j5_s25_load.csv.xz": {
+    "rows": 64800,
+    "sha256": "bce967340629f69922ecd2bb55126272ec62441ffdbf0e169937722d8658ebd3",
+    "size_bytes": 13852331
+  },
+  "scenarios/n11_j5_s25_traction.csv.xz": {
+    "rows": 1936733,
+    "sha256": "a073e0ee52894de9074b27091c7fe2271c86cb48761bb1476917b3e3d55b0742",
+    "size_bytes": 169887195
+  },
+  "scenarios/n11_j5_s35_load.csv.xz": {
+    "rows": 64800,
+    "sha256": "b4413e0ecec21c8df04a8f8b6d571c206b8e239d287bda155136b469e1669e60",
+    "size_bytes": 13853410
+  },
+  "scenarios/n11_j5_s35_traction.csv.xz": {
+    "rows": 1936639,
+    "sha256": "9b3761b9b28b8ab377fb36a539d4ba10b39b244b274ecc15add037009ce55dab",
+    "size_bytes": 169878823
+  },
+  "scenarios/n11_j5_s45_load.csv.xz": {
+    "rows": 64800,
+    "sha256": "c5d64952096a1c9b3a6dcc255146a7da26030617f8aefb369475f7294198d607",
+    "size_bytes": 13853346
+  },
+  "scenarios/n11_j5_s45_traction.csv.xz": {
+    "rows": 1935643,
+    "sha256": "d51f75bca139fe607426801b651173106d183badaef8de6c028711b442ef8613",
+    "size_bytes": 169789478
+  },
+  "scenarios/n11_j5_s55_load.csv.xz": {
+    "rows": 64800,
+    "sha256": "f44204b47446ec2a6dc8728ce798d1548576bfe718e2aef865830b164873443c",
+    "size_bytes": 13856355
+  },
+  "scenarios/n11_j5_s55_traction.csv.xz": {
+    "rows": 1935081,
+    "sha256": "537a21252c532d77342e990c50156ff6ce499c3062992afac061443e447e8e20",
+    "size_bytes": 169739079
+  },
+  "scenarios/n11_j5_s65_load.csv.xz": {
+    "rows": 64800,
+    "sha256": "8747e59ea3d8d30c6385f999ff1454cbecf3fcf689422ecab945aa2f766c7dfd",
+    "size_bytes": 13853308
+  },
+  "scenarios/n11_j5_s65_traction.csv.xz": {
+    "rows": 1936119,
+    "sha256": "516bf974a23cc2ead52c60f9cc2dbe91823348a405c9e43251091e8a4b7f31a5",
+    "size_bytes": 169832501
+  },
+  "scenarios/n22_j0_s15_load.csv.xz": {
+    "rows": 64800,
+    "sha256": "ce5901eb61e6cfa8dbf5b309b5bfc12105120093a6f30a8698cee347ac67e1c7",
+    "size_bytes": 27612543
+  },
+  "scenarios/n22_j0_s15_traction.csv.xz": {
+    "rows": 2963308,
+    "sha256": "9e3c21497d471219e52f45611ffbeb496cceb94bb69498262fe4600ab941a7da",
+    "size_bytes": 267561012
+  },
+  "scenarios/n33_j0_s15_load.csv.xz": {
+    "rows": 64800,
+    "sha256": "ada24be93df795f609e8e89c9fffb129980d3244e3b9a16915fc0bd2e9aa352f",
+    "size_bytes": 41486740
+  },
+  "scenarios/n33_j0_s15_traction.csv.xz": {
+    "rows": 4421828,
+    "sha256": "7c06cf729c5e6d509d8d1c65cf4f466d7c3ec0e50161a222c418bb0e9e9d7fee",
+    "size_bytes": 402797232
+  }
+}
